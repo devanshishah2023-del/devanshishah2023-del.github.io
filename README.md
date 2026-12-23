@@ -12,6 +12,7 @@ Plain HTML, CSS, and a little vanilla JS — no build step, no dependencies.
 index.html           # all page content
 assets/styles.css    # design tokens, layout, light/dark themes
 assets/main.js       # theme toggle + scroll reveal
+assets/Devanshi_Shah_CV.pdf    # resume, linked from nav/hero/contact
 .github/workflows/deploy.yml   # deploys to GitHub Pages on every push to main
 ```
 

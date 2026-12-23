@@ -279,3 +279,13 @@ footer {
   .hero { padding: 64px 0 56px; }
   section { padding-top: 60px; }
 }
+
+/* ---------- resume links ---------- */
+.nav-resume {
+  padding: 5px 13px; border-radius: 8px;
+  border: 1px solid color-mix(in srgb, var(--accent) 34%, transparent);
+  background: var(--accent-soft); color: var(--accent) !important;
+}
+.nav-resume:hover { border-color: var(--accent); }
+.btn-resume { border-color: color-mix(in srgb, var(--accent) 34%, var(--border)); color: var(--accent); }
+.btn-resume:hover { border-color: var(--accent); }
