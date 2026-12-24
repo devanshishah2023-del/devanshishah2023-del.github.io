@@ -297,3 +297,28 @@ footer {
   background: var(--accent-soft); font-weight: 600;
 }
 .btn-resume:hover { box-shadow: 0 8px 24px color-mix(in srgb, var(--accent) 28%, transparent); }
+
+/* ---------- publications ---------- */
+.pubs { display: grid; gap: 14px; }
+.pub-item {
+  background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 20px 24px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.pub-item:hover {
+  border-color: color-mix(in srgb, var(--accent) 36%, var(--border));
+  box-shadow: var(--shadow);
+}
+.pub-item h3 { font-size: 1.02rem; font-weight: 620; line-height: 1.4; }
+.pub-item h3 a:hover { color: var(--accent); }
+.pub-meta { font-size: 13.5px; color: var(--text-faint); margin-top: 6px; }
+.pub-venue { color: var(--accent); font-weight: 600; }
+.pub-links { display: flex; gap: 8px; margin-top: 13px; }
+.pub-link {
+  font-size: 12.5px; font-weight: 550; padding: 4px 12px; border-radius: 7px;
+  border: 1px solid var(--border); background: var(--bg-sunk); color: var(--text-muted);
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.pub-link:hover { color: var(--accent); border-color: var(--accent); }
+.inline-link { color: var(--accent); font-weight: 550; border-bottom: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); }
+.inline-link:hover { border-bottom-color: var(--accent); }
